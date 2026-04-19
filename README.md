@@ -21,10 +21,13 @@ Output goes to `dist/`.
 
 A build workflow is included at `.github/workflows/build.yml`.
 
-It runs on push/PR and executes:
-- `npm ci`
+It runs on push/PR/manual trigger and executes:
+- `npm install`
 - `npm run check`
 - `npm run build`
+
+After each successful run, download artifact `hermes-dashboard-dist` from the
+workflow run page. It contains the built static site (`dist/`).
 
 ## Push to GitHub
 
